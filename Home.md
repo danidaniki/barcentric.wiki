@@ -1,1 +1,3 @@
-Welcome to the barcentric wiki!
+Welcome to the Recruiting TEST proposal page!
+
+Daniel Martinez Ramos
