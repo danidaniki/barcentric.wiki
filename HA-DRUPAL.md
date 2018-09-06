@@ -1,1 +1,0 @@
-# RECRUITING TEST - Daniel Martinez 
